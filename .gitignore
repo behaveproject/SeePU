@@ -1,0 +1,35 @@
+# Build outputs and packaged binaries
+*.exe
+*.dll
+*.lib
+*.a
+*.o
+*.obj
+*.pdb
+*.ilk
+*.iss
+*.zip
+*.tar.gz
+debug/
+release/
+build*/
+
+# Runtime data
+data/
+*.log
+*.csv
+
+# Qt/qmake generated files
+Makefile
+Makefile.*
+.qmake.stash
+moc_*.cpp
+qrc_*.cpp
+ui_*.h
+*.pro.user
+*.pro.user.*
+.qtc_clangd/
+
+# IDE/user-local files
+.vscode/
+.vs/

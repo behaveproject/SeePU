@@ -1,0 +1,29 @@
+# Configuration file for application
+
+# Parameters
+Refresh_rate(s)=1
+Monitoring_only=False
+Forced_feedback=False
+Archiving=True
+
+# Feedback Variables
+Feedback_type=Injunctive
+IntervalWindow(min)=1
+DesegregationAmount=3
+Data_viz=Bar
+Injunctive_slow=20.0
+Injunctive_stop=50.0
+
+#Metaphor Variables
+Metaphor_type=Slave
+
+# Notifications
+Notifications_on=False
+#Types are ['Surge';'Surge_app';'Interval';'Surge_lumos']
+Notifications_type=Surge_lumos
+Notifications_moving_average_window(s)=10
+Notifications_interval(min)=1
+# Notifications_Surge
+Surge_interval(%)=20
+
+

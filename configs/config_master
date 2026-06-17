@@ -1,0 +1,34 @@
+# Configuration file for application
+
+# Parameters
+Refresh_rate(s)=1
+Monitoring_only=False
+Forced_feedback=False
+Archiving=True
+Username=DefaultUsername
+
+# Feedback Variables
+#Types are ['Historical','Desegregated','Injunctive','Metaphor']
+Feedback_type=Historical
+IntervalWindow(min)=1
+DesegregationAmount=3
+#Types are ['Line','Bar','Pie'] : For stable feedback Historical -> Line / Desegregated -> Bar
+Data_viz=Line
+Injunctive_slow=20
+Injunctive_stop=50
+
+#Metaphor Variables
+Metaphor_type=Slave
+
+# Notifications
+Notifications_on=False
+#Types are ['Surge';'Surge_app';'Surge_lumos']
+Notifications_type=Surge_app
+#Analysis types are ['MovingAVG';'Plateaux';'Quarter']
+CPU_Analysis=MovingAVG
+Notifications_moving_average_window(s)=15
+Notifications_interval(min)=1
+# Notifications_Surge
+Surge_interval(%)=10
+
+
